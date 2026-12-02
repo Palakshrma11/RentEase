@@ -1,0 +1,314 @@
+.admin-dispute-page {
+  max-width: 1300px;
+  width: 95%;
+  margin: 45px auto;
+  padding: 25px;
+  color: #26352d;
+  box-sizing: border-box;
+}
+
+.admin-dispute-page > h1 {
+  color: #174b35;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.admin-dispute-page > p {
+  color: #718078;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* LOADING */
+
+.admin-dispute-loading {
+  text-align: center;
+  padding: 60px;
+  color: #174b35;
+}
+
+/* SUCCESS AND ERROR */
+
+.admin-dispute-success,
+.admin-dispute-error {
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.admin-dispute-success {
+  background: #e5f6eb;
+  color: #17613a;
+  border-left: 5px solid #248653;
+}
+
+.admin-dispute-error {
+  background: #fff0ef;
+  color: #bd3434;
+  border-left: 5px solid #dc4444;
+}
+
+/* SUMMARY CARDS */
+
+.admin-dispute-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin: 35px 0 45px;
+}
+
+.admin-dispute-summary > div {
+  background: linear-gradient(145deg, #ffffff, #f2f8f4);
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #e5eee7;
+  border-bottom: 5px solid #e98b36;
+  box-shadow: 0 7px 22px rgba(23, 75, 53, 0.07);
+  transition: 0.3s;
+}
+
+.admin-dispute-summary > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(23, 75, 53, 0.12);
+}
+
+.admin-dispute-summary h3 {
+  color: #174b35;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.admin-dispute-summary p {
+  color: #718078;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* SECTION HEADING */
+
+.admin-dispute-page > h2 {
+  color: #174b35;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.admin-no-disputes {
+  background: #f4f8f5;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  color: #718078;
+}
+
+/* DISPUTE CARD */
+
+.admin-dispute-card {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  border: 1px solid #e5eee7;
+  border-left: 6px solid #e98b36;
+  box-shadow: 0 7px 24px rgba(23, 75, 53, 0.07);
+  transition: 0.3s;
+}
+
+.admin-dispute-card:hover {
+  box-shadow: 0 12px 30px rgba(23, 75, 53, 0.12);
+}
+
+/* CARD HEADER */
+
+.admin-dispute-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.admin-dispute-card-header h3 {
+  color: #174b35;
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* STATUS BADGES */
+
+.admin-dispute-status {
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.admin-dispute-status.open {
+  background: #fff1d9;
+  color: #a76a00;
+}
+
+.admin-dispute-status.under-review {
+  background: #e8edff;
+  color: #4058a8;
+}
+
+.admin-dispute-status.in-progress {
+  background: #e0f0ff;
+  color: #1769a8;
+}
+
+.admin-dispute-status.resolved {
+  background: #e1f6e8;
+  color: #17613a;
+}
+
+.admin-dispute-status.rejected {
+  background: #ffe6e6;
+  color: #bd3434;
+}
+
+/* CUSTOMER DETAILS */
+
+.admin-dispute-details {
+  background: #f8fbf8;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.admin-dispute-details p {
+  color: #647269;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-dispute-details strong {
+  color: #174b35;
+}
+
+/* ADMIN EDIT FORM */
+
+.admin-dispute-edit {
+  border-top: 1px solid #e5eee7;
+  padding-top: 22px;
+}
+
+.admin-dispute-edit label {
+  display: block;
+  color: #174b35;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 17px 0 8px;
+}
+
+.admin-dispute-edit select,
+.admin-dispute-edit textarea {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #dce9df;
+  border-radius: 10px;
+  background: #fbfdfb;
+  color: #34463a;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.3s;
+}
+
+.admin-dispute-edit select {
+  height: 48px;
+}
+
+.admin-dispute-edit textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.admin-dispute-edit select:focus,
+.admin-dispute-edit textarea:focus {
+  border-color: #248653;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(36, 134, 83, 0.08);
+}
+
+/* SAVE BUTTON */
+
+.admin-dispute-edit button {
+  width: 210px;
+  min-height: 50px;
+  margin-top: 22px;
+  padding: 13px 22px;
+  background: linear-gradient(135deg, #174b35, #278253);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-dispute-edit button:hover {
+  background: linear-gradient(135deg, #e98b36, #f3a34e);
+  transform: translateY(-2px);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .admin-dispute-page {
+    width: 96%;
+    padding: 20px;
+  }
+
+  .admin-dispute-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .admin-dispute-page {
+    width: 100%;
+    padding: 15px;
+    margin: 20px auto;
+  }
+
+  .admin-dispute-page > h1 {
+    font-size: 27px;
+  }
+
+  .admin-dispute-summary {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .admin-dispute-summary > div {
+    padding: 22px;
+  }
+
+  .admin-dispute-card {
+    padding: 20px;
+  }
+
+  .admin-dispute-card-header h3 {
+    font-size: 19px;
+  }
+
+  .admin-dispute-edit button {
+    width: 100%;
+  }
+}

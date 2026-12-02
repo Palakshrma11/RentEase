@@ -1,0 +1,364 @@
+.admin-delivery-page {
+  max-width: 1000px;
+  width: 55%;
+  margin: 45px auto;
+  padding: 30px;
+  color: #26352d;
+  box-sizing: border-box;
+}
+
+.admin-delivery-page > h1 {
+  color: #174b35;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.admin-delivery-page > p {
+  color: #718078;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* SUCCESS AND ERROR */
+
+.delivery-success,
+.delivery-error {
+  padding: 16px 22px;
+  border-radius: 10px;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.delivery-success {
+  background: #e5f6eb;
+  color: #17613a;
+  border-left: 5px solid #248653;
+}
+
+.delivery-error {
+  background: #fff0ef;
+  color: #bd3434;
+  border-left: 5px solid #dc4444;
+}
+
+/* CREATE DELIVERY SECTION */
+
+.delivery-create-section {
+  width: 100%;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #ffffff, #f0f8f3);
+  padding: 45px;
+  border-radius: 22px;
+  margin: 35px 0;
+  border: 1px solid #dcebe1;
+  box-shadow: 0 10px 30px rgba(23, 75, 53, 0.09);
+}
+
+.delivery-create-section h2 {
+  color: #174b35;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+/* CREATE DELIVERY FORM */
+
+.delivery-create-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+
+/* CUSTOMER ORDER ID BOX - EXTRA LARGE */
+
+.delivery-create-section form input {
+  display: block;
+  width: 100%;
+  height: 100px !important;
+  min-height: 100px;
+  padding: 25px 30px !important;
+  box-sizing: border-box;
+  border: 2px solid #cbded1;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #174b35;
+  font-size: 22px !important;
+  outline: none;
+  transition: 0.3s;
+}
+
+.delivery-create-section form input::placeholder {
+  color: #9aa79e;
+  font-size: 20px;
+}
+
+.delivery-create-section form input:focus {
+  border-color: #248653;
+  box-shadow: 0 0 0 5px rgba(36, 134, 83, 0.12);
+}
+
+/* CREATE DELIVERY BUTTON - EXTRA LARGE */
+
+.delivery-create-section form button {
+  display: block;
+  width: 100%;
+  height: 100px !important;
+  min-height: 100px;
+  padding: 25px !important;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #174b35, #278253);
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  font-size: 25px !important;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(23, 75, 53, 0.18);
+  transition: all 0.3s ease;
+}
+
+.delivery-create-section form button:hover {
+  background: linear-gradient(135deg, #e98b36, #f3a34e);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(233, 139, 54, 0.22);
+}
+
+/* SUMMARY CARDS */
+
+.delivery-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin: 40px 0;
+}
+
+.delivery-summary > div {
+  background: linear-gradient(145deg, #ffffff, #f2f8f4);
+  padding: 28px;
+  border-radius: 17px;
+  border: 1px solid #e5eee7;
+  border-bottom: 5px solid #e98b36;
+  box-shadow: 0 7px 22px rgba(23, 75, 53, 0.07);
+  transition: 0.3s;
+}
+
+.delivery-summary > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(23, 75, 53, 0.12);
+}
+
+.delivery-summary h3 {
+  color: #174b35;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.delivery-summary p {
+  color: #718078;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ALL DELIVERY RECORDS HEADING */
+
+.admin-delivery-page > h2 {
+  color: #174b35;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 40px 0 25px;
+}
+
+/* DELIVERY CARDS */
+
+.admin-delivery-card {
+  background: #ffffff;
+  padding: 32px;
+  margin-bottom: 28px;
+  border-radius: 19px;
+  border: 1px solid #e5eee7;
+  border-left: 6px solid #e98b36;
+  box-shadow: 0 7px 24px rgba(23, 75, 53, 0.07);
+  transition: 0.3s;
+}
+
+.admin-delivery-card:hover {
+  box-shadow: 0 12px 30px rgba(23, 75, 53, 0.12);
+}
+
+.admin-delivery-card > h3 {
+  color: #174b35;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.admin-delivery-card > p {
+  color: #647269;
+  font-size: 15px;
+  margin: 12px 0;
+  line-height: 1.7;
+}
+
+.admin-delivery-card strong {
+  color: #174b35;
+}
+
+/* DELIVERY EDIT FORM */
+
+.delivery-edit-form {
+  margin-top: 25px;
+  padding-top: 25px;
+  border-top: 1px solid #e5eee7;
+}
+
+.delivery-edit-form label {
+  display: block;
+  color: #174b35;
+  font-weight: 700;
+  font-size: 14px;
+  margin: 18px 0 8px;
+}
+
+.delivery-edit-form input,
+.delivery-edit-form select,
+.delivery-edit-form textarea {
+  display: block;
+  width: 100%;
+  padding: 15px 17px;
+  border: 1.5px solid #dce9df;
+  border-radius: 10px;
+  background: #fbfdfb;
+  color: #34463a;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.3s;
+}
+
+.delivery-edit-form input:focus,
+.delivery-edit-form select:focus,
+.delivery-edit-form textarea:focus {
+  border-color: #248653;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(36, 134, 83, 0.08);
+}
+
+.delivery-edit-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* SAVE CHANGES BUTTON */
+
+.delivery-edit-form button {
+  width: 220px;
+  min-height: 55px;
+  margin-top: 22px;
+  padding: 14px 25px;
+  background: linear-gradient(135deg, #174b35, #278253);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delivery-edit-form button:hover {
+  background: linear-gradient(135deg, #e98b36, #f3a34e);
+  transform: translateY(-2px);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .delivery-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-delivery-page {
+    padding: 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .admin-delivery-page {
+    width: 100%;
+    padding: 15px;
+    margin: 20px auto;
+  }
+
+  .admin-delivery-page > h1 {
+    font-size: 27px;
+  }
+
+  .delivery-create-section {
+    padding: 22px;
+  }
+
+  .delivery-create-section h2 {
+    font-size: 22px;
+  }
+
+  .delivery-create-section form input {
+    height: 75px !important;
+    min-height: 75px;
+    font-size: 17px !important;
+  }
+
+  .delivery-create-section form input::placeholder {
+    font-size: 15px;
+  }
+
+  .delivery-create-section form button {
+    height: 75px !important;
+    min-height: 75px;
+    font-size: 19px !important;
+  }
+
+  .delivery-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-delivery-card {
+    padding: 20px;
+  }
+
+  .delivery-edit-form button {
+    width: 100%;
+  }
+}
+/* Smaller Create Delivery Boxes */
+
+.delivery-create-section {
+  padding: 22px;
+}
+
+.delivery-create-section form {
+  gap: 12px;
+}
+
+.delivery-create-section form input {
+  height: 48px !important;
+  min-height: 48px !important;
+  padding: 10px 15px !important;
+  font-size: 15px !important;
+  border-radius: 9px;
+}
+
+.delivery-create-section form input::placeholder {
+  font-size: 14px;
+}
+
+.delivery-create-section form button {
+  height: 48px !important;
+  min-height: 48px !important;
+  padding: 10px !important;
+  font-size: 16px !important;
+  border-radius: 9px;
+}

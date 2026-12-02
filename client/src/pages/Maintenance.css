@@ -1,0 +1,177 @@
+
+.maintenance-page {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f5f8f5;
+  color: #20352a;
+}
+
+.maintenance-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.maintenance-header h1 {
+  font-size: 36px;
+  color: #174d35;
+  margin-bottom: 10px;
+}
+
+.maintenance-header p {
+  color: #68786d;
+  font-size: 16px;
+}
+
+.maintenance-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: start;
+}
+
+.maintenance-form-card,
+.maintenance-history {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.06);
+}
+
+.maintenance-form-card h2,
+.maintenance-history h2 {
+  color: #174d35;
+  margin-bottom: 24px;
+  font-size: 23px;
+}
+
+.maintenance-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.maintenance-form-card label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.maintenance-form-card input,
+.maintenance-form-card select,
+.maintenance-form-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.maintenance-form-card input:focus,
+.maintenance-form-card select:focus,
+.maintenance-form-card textarea:focus {
+  border-color: #24834f;
+  box-shadow: 0 0 0 3px rgba(36, 131, 79, 0.1);
+}
+
+.maintenance-form-card textarea {
+  resize: vertical;
+}
+
+.maintenance-form-card button {
+  background: #174d35;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.maintenance-form-card button:hover {
+  background: #f28c28;
+}
+
+.maintenance-request-card {
+  padding: 20px;
+  border: 1px solid #e5ece6;
+  border-left: 4px solid #24834f;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  background: #fbfdfb;
+}
+
+.maintenance-request-card h3 {
+  color: #174d35;
+  margin-bottom: 12px;
+}
+
+.maintenance-request-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #536258;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.maintenance-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.maintenance-status.requested {
+  background: #fff0d9;
+  color: #a96300;
+}
+
+.maintenance-status.in-progress {
+  background: #e1efff;
+  color: #1760a5;
+}
+
+.maintenance-status.resolved {
+  background: #dff5e7;
+  color: #18733b;
+}
+
+.maintenance-status.rejected {
+  background: #ffe2e2;
+  color: #b52b2b;
+}
+
+.maintenance-error {
+  color: #c62828;
+  margin-top: 15px;
+}
+
+@media (max-width: 850px) {
+  .maintenance-container {
+    grid-template-columns: 1fr;
+  }
+
+  .maintenance-page {
+    padding: 30px 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .maintenance-header h1 {
+    font-size: 28px;
+  }
+
+  .maintenance-form-card,
+  .maintenance-history {
+    padding: 20px;
+  }
+}

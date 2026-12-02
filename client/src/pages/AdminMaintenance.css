@@ -1,0 +1,304 @@
+.admin-maintenance-page {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f4f7f4;
+  color: #26382c;
+  box-sizing: border-box;
+}
+
+.admin-maintenance-page * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.admin-maintenance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.admin-maintenance-header h1 {
+  font-size: 32px;
+  color: #174d35;
+  margin: 0 0 10px;
+}
+
+.admin-maintenance-header p {
+  color: #718078;
+  margin: 0;
+}
+
+.maintenance-back-btn {
+  background: #174d35;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.maintenance-back-btn:hover {
+  background: #f28c28;
+}
+
+/* STATISTICS */
+.admin-maintenance-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.maintenance-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border-bottom: 4px solid #24834f;
+}
+
+.maintenance-stat-card h3 {
+  font-size: 14px;
+  color: #718078;
+  margin: 0 0 12px;
+}
+
+.maintenance-stat-card h2 {
+  color: #174d35;
+  font-size: 30px;
+  margin: 0;
+}
+
+/* MAIN CONTENT */
+.admin-maintenance-content {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.admin-maintenance-content > h2 {
+  color: #174d35;
+  margin: 0 0 25px;
+  font-size: 23px;
+}
+
+/* REQUEST GRID */
+.admin-maintenance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* REQUEST CARD */
+.admin-maintenance-card {
+  border: 1px solid #e4ece5;
+  border-radius: 13px;
+  padding: 22px;
+  background: #fbfdfb;
+}
+
+.admin-maintenance-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.admin-maintenance-card-header h3 {
+  color: #174d35;
+  font-size: 19px;
+  margin: 0;
+}
+
+/* STATUS */
+.admin-maintenance-status {
+  padding: 7px 12px;
+  border-radius: 25px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.admin-maintenance-status.requested {
+  background: #fff0d9;
+  color: #a96300;
+}
+
+.admin-maintenance-status.in-progress {
+  background: #e1efff;
+  color: #1760a5;
+}
+
+.admin-maintenance-status.resolved {
+  background: #dff5e7;
+  color: #18733b;
+}
+
+.admin-maintenance-status.rejected {
+  background: #ffe2e2;
+  color: #b52b2b;
+}
+
+/* DETAILS */
+.admin-maintenance-details {
+  border-top: 1px solid #e5ece6;
+  border-bottom: 1px solid #e5ece6;
+  padding: 15px 0;
+  margin-bottom: 18px;
+}
+
+.admin-maintenance-details p {
+  color: #58695e;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-maintenance-details strong {
+  color: #304638;
+}
+
+/* NOTES */
+.admin-maintenance-card label {
+  display: block;
+  font-weight: 700;
+  color: #304638;
+  font-size: 14px;
+  margin-bottom: 9px;
+}
+
+.admin-maintenance-card textarea {
+  width: 100%;
+  min-height: 85px;
+  padding: 12px;
+  border: 1px solid #dce5de;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  resize: vertical;
+  outline: none;
+}
+
+.admin-maintenance-card textarea:focus {
+  border-color: #24834f;
+  box-shadow: 0 0 0 3px rgba(36, 131, 79, 0.1);
+}
+
+/* ACTION BUTTONS */
+.admin-maintenance-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.admin-maintenance-actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #174d35;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-maintenance-actions button:hover {
+  background: #24834f;
+  transform: translateY(-2px);
+}
+
+.admin-maintenance-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-maintenance-actions .maintenance-reject-btn {
+  background: #c83e3e;
+}
+
+.admin-maintenance-actions .maintenance-reject-btn:hover {
+  background: #a82323;
+}
+
+.maintenance-completed {
+  color: #18733b;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.maintenance-rejected {
+  color: #b52b2b;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* EMPTY STATE */
+.admin-maintenance-empty {
+  text-align: center;
+  padding: 45px 15px;
+  background: #f8faf8;
+  border-radius: 12px;
+}
+
+.admin-maintenance-empty h3 {
+  color: #174d35;
+}
+
+.admin-maintenance-empty p {
+  color: #718078;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .admin-maintenance-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-maintenance-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-maintenance-page {
+    padding: 25px 15px;
+  }
+
+  .admin-maintenance-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-maintenance-header h1 {
+    font-size: 26px;
+  }
+
+  .admin-maintenance-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .maintenance-stat-card {
+    padding: 17px;
+  }
+
+  .maintenance-stat-card h2 {
+    font-size: 24px;
+  }
+
+  .admin-maintenance-content {
+    padding: 18px;
+  }
+
+  .admin-maintenance-card {
+    padding: 16px;
+  }
+}

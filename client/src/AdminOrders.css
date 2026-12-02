@@ -1,0 +1,165 @@
+/* MAIN PAGE */
+.admin-orders {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f4f8f5;
+  font-family: Arial, sans-serif;
+}
+
+.admin-orders > h1 {
+  color: #174b35;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.admin-orders > p {
+  color: #68776e;
+  font-size: 15px;
+}
+
+.admin-orders > h2 {
+  display: inline-block;
+  background: #e1f1e7;
+  color: #17623d;
+  padding: 12px 22px;
+  border-radius: 10px;
+  margin: 20px 0;
+  font-size: 19px;
+}
+
+/* ORDERS GRID */
+.admin-orders-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* ORDER CARD */
+.admin-order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e1eae3;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+
+.admin-order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.admin-order-card h2 {
+  color: #17613d;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.admin-order-card h3 {
+  color: #1d573b;
+  font-size: 17px;
+  margin: 18px 0 12px;
+}
+
+.admin-order-card h4 {
+  color: #263b2e;
+  font-size: 16px;
+}
+
+.admin-order-card p {
+  color: #5b675f;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-order-card strong {
+  color: #294c38;
+}
+
+.admin-order-card hr {
+  border: none;
+  border-top: 1px solid #e8eee9;
+  margin: 18px 0;
+}
+
+/* PRODUCT DETAILS */
+.admin-order-product {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin: 12px 0;
+  background: #f7faf7;
+  border-radius: 10px;
+  border: 1px solid #e8eee9;
+}
+
+.admin-order-product img {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.admin-order-product h4 {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.admin-order-product p {
+  margin: 3px 0;
+  width: 100%;
+}
+
+/* ORDER STATUS */
+.admin-order-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbdccf;
+  border-radius: 9px;
+  background: #f7faf7;
+  color: #174b35;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.admin-order-card select:focus {
+  border-color: #218653;
+  box-shadow: 0 0 0 3px rgba(33, 134, 83, 0.1);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .admin-orders {
+    padding: 25px 4%;
+  }
+
+  .admin-orders > h1 {
+    font-size: 25px;
+  }
+
+  .admin-orders-list {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-order-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .admin-orders {
+    padding: 18px 12px;
+  }
+
+  .admin-order-product img {
+    width: 65px;
+    height: 65px;
+  }
+}

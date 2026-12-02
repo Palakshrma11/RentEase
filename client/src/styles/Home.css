@@ -1,0 +1,409 @@
+.rentease-home {
+  color: #29251f;
+  background: #fff;
+  overflow: hidden;
+}
+
+.rentease-home a {
+  text-decoration: none;
+}
+
+/* HERO */
+
+.luxury-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 65px 9%;
+  background:
+    linear-gradient(90deg, rgba(25, 23, 20, 0.78), rgba(25, 23, 20, 0.1)),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+  color: white;
+}
+
+.hero-tag,
+.section-heading span {
+  color: #b18b55;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1.12;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.hero-content h1 span {
+  color: #e2c69c;
+}
+
+.hero-content > p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #eee7dc;
+  max-width: 480px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  background: #b18b55;
+  color: white;
+  padding: 15px 27px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #96703d;
+  color: white;
+}
+
+.hero-link {
+  color: white;
+  font-size: 14px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 55px;
+  flex-wrap: wrap;
+}
+
+.hero-stats h3 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.hero-stats span {
+  font-size: 12px;
+  color: #e0d8cc;
+}
+
+/* COMMON SECTIONS */
+
+.home-section,
+.featured-section,
+.why-section {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.section-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* CATEGORIES */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.category-card {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  display: block;
+  color: white;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.category-card:hover img {
+  transform: scale(1.08);
+}
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 25px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+}
+
+.category-overlay h3 {
+  font-size: 25px;
+  margin: 0 0 8px;
+}
+
+.category-overlay span {
+  font-size: 12px;
+  color: #e8d0aa;
+}
+
+/* FEATURED PRODUCTS */
+
+.featured-section {
+  background: #f8f6f2;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.featured-card {
+  background: white;
+  transition: 0.3s;
+}
+
+.featured-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+  height: 230px;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.featured-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+.product-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #b18b55;
+  color: white;
+  padding: 6px 12px;
+  font-size: 10px;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info > span {
+  color: #a17c48;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.product-info h3 {
+  font-size: 17px;
+  margin: 10px 0 18px;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-bottom p {
+  font-weight: 700;
+  color: #a17c48;
+  margin: 0;
+}
+
+.product-bottom small {
+  font-weight: 400;
+  color: #777;
+}
+
+.product-bottom a {
+  color: #29251f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.view-all {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.view-all a {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 1px solid #b18b55;
+  color: #96703d;
+  transition: 0.3s;
+}
+
+.view-all a:hover {
+  background: #b18b55;
+  color: white;
+}
+
+/* BENEFITS */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.benefit-card {
+  text-align: center;
+  padding: 30px 18px;
+  background: #f8f6f2;
+}
+
+.benefit-card > div {
+  font-size: 35px;
+  color: #b18b55;
+  margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+  font-size: 17px;
+}
+
+.benefit-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #777;
+}
+
+/* OFFER */
+
+.offer-section {
+  margin: 20px 8% 80px;
+  padding: 70px 8%;
+  background:
+    linear-gradient(90deg, rgba(25, 23, 20, 0.82), rgba(25, 23, 20, 0.3)),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600")
+    center/cover no-repeat;
+  color: white;
+}
+
+.offer-section > div {
+  max-width: 550px;
+}
+
+.offer-section span {
+  color: #e2c69c;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.offer-section h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.offer-section p {
+  line-height: 1.8;
+  color: #eee;
+  margin-bottom: 28px;
+}
+
+.offer-section a {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #b18b55;
+  color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .featured-grid,
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .luxury-hero {
+    min-height: 570px;
+    padding: 50px 7%;
+  }
+
+  .hero-stats {
+    gap: 20px;
+  }
+
+  .home-section,
+  .featured-section,
+  .why-section {
+    padding: 60px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .category-grid,
+  .featured-grid,
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    height: 240px;
+  }
+
+  .product-image {
+    height: 260px;
+  }
+
+  .offer-section {
+    margin: 10px 5% 50px;
+    padding: 45px 7%;
+  }
+
+  .offer-section h2 {
+    font-size: 29px;
+  }
+}
+
+.developer-credit {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #777;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
