@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://YOUR-RENDER-BACKEND-URL.onrender.com/api"
+  baseURL: "https://rentease-2-drju.onrender.com/api"
 });
 
 export default API;
