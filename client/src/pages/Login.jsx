@@ -32,10 +32,8 @@ function Login() {
 
       const { user, token } = response.data;
 
-      // Save JWT token
       localStorage.setItem("renteaseToken", token);
 
-      // Save logged-in user
       localStorage.setItem(
         "renteaseCurrentUser",
         JSON.stringify(user)
@@ -50,7 +48,8 @@ function Login() {
       }
 
     } catch (error) {
-      console.error("Login Error:", error);
+      console.log("Login Error:", error);
+      console.log("Server Response:", error.response?.data);
 
       alert(
         error.response?.data?.message ||
@@ -64,9 +63,7 @@ function Login() {
 
   return (
     <div className="auth-page">
-
       <form className="auth-form" onSubmit={handleLogin}>
-
         <h1>Welcome Back!</h1>
 
         <p>Login to your RentEase account.</p>
@@ -96,9 +93,7 @@ function Login() {
         <p>
           Don't have an account? <Link to="/register">Register</Link>
         </p>
-
       </form>
-
     </div>
   );
 }
